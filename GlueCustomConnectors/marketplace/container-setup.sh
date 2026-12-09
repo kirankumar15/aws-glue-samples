@@ -54,7 +54,7 @@ call_help(){
 
   # To create a Dockerfile
 cat > Dockerfile <<- "EOF"
-FROM amazonlinux
+FROM amazonlinux:2023
 COPY ./connector_jars  ./jars
 EOF
  
